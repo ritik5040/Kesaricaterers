@@ -1,0 +1,55 @@
+Please organize the menu in the following format:
+
+Juices: Anar Juice, Orange Juice, Black Grapes Juice, Aloo Bukhara (Plum) Juice, Falsa Juice, Watermelon Juice, Pineapple Juice, Anar Mix Fruits Juice, Apple Real Juice, Mix Fruits Juice, Kiwi Juice, Guava Real Juice, Litchi Real Juice, Mango Real Juice, Tomato Juice, Blackberry Real Juice.
+
+Shakes: Kesar Badam Shake, Badam Shake, Kaju Anjeer Shake, Kesariya Thandai, Strawberry Shake, Chocolate Shake, Khus Shake, Black Currant Shake, Sitafal Shake, Iced Tea, Mango Shake, Kaju Drakh Shake, Khajoor Shake, Pista Shake, Shake Limoni, Orange Shake, Miranda Shake, Cold Coffee, Cold Coffee with Ice Cream, Shake Gulab, Kesar Pista Shake.
+
+Soups: Cream of Tomato Soup, Tomato Basil Soup, Tomato Coriander Agarwals Soup, Tamatar Dhaniya Shorba, Tomato Rasam, Minestrone Soup, Almond Soup, Badam Vegetable Soup, Sweet Corn Soup, Hot & Sour Soup.
+
+Mocktails: Virgin Mary, Fruit Punch, Strawberry Daiquiri, Blue Lagoon, Midnight Beauty, Green River, Litchi Cordial, Pina Colada, Hawaiian Beach Cooler, Tender Berry, Peach Pina Colada, Litchi Lime Float, Orange Blossom, Guava Orange Blossom, Ice on Fire, Narial Limoni Water, Angel Kiss (Coffee & Mint), Lemon Ice Tea, Mint Ice Tea, Strawberry Lassi, Kiwi Blossom, Ice Cream Soda Limoni, Khatta Mitha Imli Pani, Pineapple Slush, Kala Khatta Slush, Coconut Lagoon.
+
+Appetizers: P.P. Samosa, Kalmi Wada, Kaju Kastoori Kabab, Paneer Papad Lapeta, Papad Churi, Crispy Corn Shot, Malai Broccoli, Najakati Paneer, Lemon Spring Roll, Dahi Kebab, Peri Peri Fries, Dry Fruit Shots, Mini Burger, Cheese Ball, Baked Canopy.
+
+Live Stalls :-
+ Chaat Counter: Golgappe, Ambala Ke Golgappe, Delhi Ka Khomcha, Raj Kachori, Laccha Tokri, Aloo Papdi Chaat, Dahi Gujiya, Dahi Bhalla, Palak Patta Chaat, Kanji Wada, Dahi Ka Rajbhog, Dahi Ghewar Chaat, Dahi Ke Golgappe, Bhel Puri, Sev Puri, Chinese Bhel, Haldwani Tikki Roll, Tikki Agarwals, Dal Paneer Ki Tikki, Kele Ki Tikki, Sindhi Dal Pakwan, Indore Ki Khichdi, Pav Bhaji, Dabeli, Veg Burger, Dal Ki Pakori, Samosa, Dahi Jhunjhun Chaat, Khati Roll, Khati Kabad, Rumali Roti Counter, Mini Fry Idli, Mini Dosa, Mini Uttapam, Idli Taka Tak, Mysore Bada, Kaju Fry Chaat, Mushroom Taka-Tak with Pav, Soyabean Chaap with Rumali Roti, Soya Keema Matar with Rumali Roti, Roasted Khazana, Munakka Anjeer Chaat, Sizzler Pizza, Stuffed Paneer Sizzler, Idli Pizza, Baked Garlic Bread, French Fries.
+
+South Indian: Dosa, Idli, Vada, Spring Dosa, Cheese Dosa, Rava Dosa, Curd Rice, Lemon Rice, Appe Sooji, Uttapam, Tomato Chutney, Coconut Chutney, Rasam, Sambhar, Appam with Coconut Vegetables, Shahi Pongal.
+
+Italian: Herbs Fettuccini Pasta, Penne Rigate Pasta, Fusilli Pasta, Farfalle Tri-Colour Pasta, Arrabbiata Sauce, Cheese & Cream Sauce, Olio Peperoncino Sauce, Basil & Walnut Pesto Sauce, Pizza Coc, Pizza Romano, Margherita Pizza, Bruschetta, Garlic Bread.
+
+Chinese: Hakka Noodles, American Chopsuey, Chowmein, Longlife Flat Noodles, Burnt Garlic Noodles, Fried Rice, Ginger Fried Rice, Szechwan Fried Rice, Chilli Paneer, Paneer Baby Corn with Spinach Almonds, Paneer Szechwan, Honeyed Szechwan Paneer with Sesame, Crispy Baby Corn & Paneer in Hot Sauce, Vegetable Manchurian, Chilli Baby Corn, Mandarin Ginger Paneer, Vegetable in Hunan Sauce, Sweet & Sour Crisp Vegetables.
+
+Main course :-
+Salads: Green Fresh Live Salad Counter, Sirka Pyaz, Masala Onion Rings, Mix Kachumar, Pickles, Murabba, Sprouted Salad, Russian Salad, Pasta Salad, Macaroni Salad, Veg Chopped Salad.
+
+Curd & Raita: Dahi Bada, Dahi Meva Gujiya, Shekhawati Dahi Bada, Boondi Raita, Pineapple Raita, Vegetable Raita, Mix Fruit Raita, Bathue Ka Raita, Pittor Ka Raita, Dahi Pakori, Potato Raita, Hyderabadi Raita, Lauki Ka Raita, Fry Mirch Curd, Dahi Mehfil Agarwals, Fresh Dahi Kunda, Kesar Dahi Kunda.
+
+Vegitables or curry :-
+Paneer Specialities: Stuffed Paneer, Paneer Lababdar, Kadai Paneer, Paneer Butter Masala, Shahi Paneer, Khoya Paneer, Paneer Pasanda, Paneer Lucknowi, Palak Paneer, Matar Paneer, Laccha Paneer, Paneer Malai Khurchan, Paneer Taka-Tak, Live Paneer Counter, Paneer Amritsari (Live).
+
+Aloo Specialities: Rajasthani Aloo Pyaz, Dum Aloo, Stuffed Coriander Potato, Aloo Bhojpuri, Dum Aloo Achari, Cherry Potato, Dum Aloo Kashmiri, Zeera Aloo, Aloo Sikampuri.
+
+Kofta Specialities: Kashmiri Kofta, Nargisi Kofta, Malai Kofta, Makhmali Kofta, Vegetable Kofta, Kofta Mughlai (Live), Kofta Akbari (Live), Gulab Jamun Kofta (Live).
+
+Palak Specialities: French Corn Palak, Corn Methi Malai, Palak Baby Corn, Mootia Palak.
+Chana Specialities: Pindi Chana, Khoya Chana Sunhari, Amritsari Chana, Kala Chana, Chana Darbari.
+
+Gatta Specialities: Govind Gatta, Gatta Do Pyaza, Jodhpuri Gatta, Jaipuri Gatta, Besania Do Pyaza, Jodhpuri Chakki, Chakki Do Pyaza.
+
+Breads: Plain Naan, Stuffed Naan, Paneer Naan, Family Naan, Baby Naan, Khandhari Naan, Gilafi Naan, Garlic Naan, Laccha Paratha, Pudina Paratha, Reshmi Laccha, Stuffed Paratha, Plain Kulcha, Stuffed Kulcha, Paneer Kulcha, Butter Ajwain Tandoori, Tandoori Roti, Khasta Missi.
+
+Papad: Roasted Bikaneri Papad, Fry Papad, Lijjat Papad, Sindhi Papad, Papad Ki Churi, Chane Ka Papad, Sabudana Papad, Pola Papad (Kheeche), Masala Onion Papad, Aloo Ka Papad.
+
+Namkeen: Khasta Kachori, Agra Kachori, Samosa, Matar Samosa, Kalmi Bada, Dal Ki Pakodi, Paneer Pakoda, Mirchi Bada Coin, Paneer Roll, Sabudana Tikki, Kele Ke Cutlets, Shahi Namkeen, Ker Sangri/Fali/Kachri, Potato Chips, Aloo Ka Laccha.
+
+Sweets :-
+
+Dry Fruit Sweets: Pista Lounge, Pista Rainbow, Pista Ball, Pista Softy, Pista Fancy Agarwals, Pista Badam Boat, Badam Katli, Badam Pista Katli, Badam Fancy, Badam Pista Sangam Katli, Baked Badam Roll, Kaju Katli, Kesaria Kaju Katli, Kaju Pista Roll, Kaju Pista Coin, Kaju Anjeer Roll, Kaju Fancy, Tirangi Barfi, Baked Dry Fruit, Til Dry Fruit Live, Kaju Pista Tarbooz, Kaju Pista Kalash, Kaju Anjeer Cutlet, Kaju Pista Jalebi, Kaju Pista Gujiya, Kaju Pista Mango, Kaju Pista Strawberry, Kaju Diamond Cake, Kaju Pista Surajmukhi, Kaju Gulkand Paan, Kaju Chocolate Katli, Kaju Pista Honey Dew.
+
+Desi Ghee Sweets: Baked Malpua, Baked Boondi, Dil Jani, Rabdi Ke Malpue, Stuffed Gulab Jamun, Kala Jamun, Delhi Ka Jamun (Pantua), Mini Ghewar, Moong Rasbhari, Kesar Imarti, Kesar Jalebi, Fruit Jalebi, Baked Motia Kaju, Meva Gujiya, Mawa Ki Kachori, Meva Bati, Halwai Ke Dane, Baked Jamun, Half Gulab Jamun, Shahi Kheer, Khajoor Gud Rasgulla, Mini Fini, Mishri Mawa, Makkhan Bada (Balushahi), Soan Papdi, Kanpuri Ladoo, Doda Burfi, Patisa.
+
+Cold Sweets: Rasgulla, Orange Rasgulla, Rajbhog, White Rajbhog, Cham Cham, Malai Gori, Malai Paan, Petha Gilori, Petha Mango Sandwich, Petha Pista Roll, Pista Rainbow, Kesar Rasmalai, Strawberry Rasmalai, Amrit Bhog Agarwals, Chinese Rasgulla, Indrani Fruit, Fruit Indrani, Badam Mishri Mawa, Litchi Almond Agarwals, Kulhad Vanilla Roll, Bengali Fancy Agarwals, Mango Rabdi, Sitafal Rabdi, Litchi Rabdi, Badam Rabdi, Fruit Rabdi, Fruit Cream, Kesar Pista Shreekhand, Mango Risotto, Mango Bengali Ball, Aam Ka Kalakand, Anurodh Sandesh, Pineapple Barfi, Kaccha Gulla, Kesar Angoor, Petha Pista Ball, Chenna Toast, Stuffed Litchi, Khajoor Ki Rabdi, Banarsi Khurchan, Makkhan Samosa, Makkhan Tarbuj, Makkhan Santara, Makkhan Pakiza, Akshay Bhog, Makkhan Chikoo, Dolat Ka Jhag, Sandesh (Sugar Free), Raspberry, Mini Rasgulla, Chena Sandwich, Cherry Bhog, Orange Bhog, Sandesh Pista, Kheer Puri in Sarai, Fruit Cup.
+
+Halwa Specialities: Badam Halwa, Badam Dal Halwa, Moong Dal Halwa, Tiranga Halwa, Bikaneri Gond Pak, Badam Pak, Kesar Pista Badam Pak, Gajar Halwa, Sooji Halwa, Pineapple Sooji Halwa, Pista Halwa.
+
+Desserts: Matka Kulfi, Tan-Tan Kulfi, Kesar Pista Kulfi, Mango Kulfi, Ice Cream (Choice of Flavours and Brand).
